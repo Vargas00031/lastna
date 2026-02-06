@@ -1,0 +1,1 @@
+ C:\\Users\\user\\Downloads\\AMC_PRESENTATION-master\\.dart_tool\\flutter_build\\590dbc926fc8c30d12d1d12447da7547\\native_assets.json: 
